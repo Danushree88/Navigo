@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1729953911 source:d:\sem  3\advanced data structures\ads_package\bus_capacity\main.c
+	<stdio.h>
+	<stdlib.h>
+	<limits.h>
+	<string.h>
+	<math.h>
+
